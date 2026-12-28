@@ -3,7 +3,7 @@ export const center = {
  address:'부산시 해운대구 양운로 42번길 스타프라자 빌딩 902호',
  blog:'https://blog.naver.com/liaetowellness', instagram:'https://www.instagram.com/liaeto_official/', youtube:'https://www.youtube.com/@liaeto_official',
  map:'https://map.naver.com/p/search/'+encodeURIComponent('부산시 해운대구 양운로 42번길 스타프라자 빌딩 902호'),
- hero:'/images/color-pilates-supplied-v7.webp', homeHero:'/images/hero-liaeto-integrated-v6.webp', logo:'/images/liaeto-official-logo.jpg', founderPhoto:'/images/founder-original.webp', digitalImage:'/images/digital-classroom-v2.webp', aiTeachingImage:'/images/ai-mobile-monitor-v4.webp',
+ hero:'/images/color-pilates-supplied-v7.webp', homeHero:'/images/hero-liaeto-integrated-v6.webp', logo:'/images/liaeto-official-logo.jpg', founderPhoto:'/images/founder-selected-202612.jpg', digitalImage:'/images/digital-classroom-v2.webp', aiTeachingImage:'/images/ai-mobile-monitor-v4.webp',
 };
 export const services = [
  {id:'color-therapy',name:'컬러테라피 상담',short:'컬러테라피',desc:'색을 통해 마음을 들여다보는 시간',image:'/images/program-color-therapy.webp',target:'지금의 마음과 감정을 차분히 살펴보고 싶은 분',learn:'마음에 머무는 색을 선택하고, 색에 담긴 개인적인 느낌을 대화로 풀어봅니다.',steps:['현재 마음 나누기','색 선택과 탐색','일상에서 나를 돌보는 방법 정리']},
