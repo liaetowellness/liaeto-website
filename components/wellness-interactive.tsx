@@ -19,7 +19,7 @@ export function WellnessShell({path,children}:{path:string;children:React.ReactN
  try{const data=Object.fromEntries(new FormData(form));const r=await fetch('/api/consultation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const result=await r.json() as {receipt?:string;error?:string};if(!r.ok||!result.receipt)throw new Error(result.error||'접수 여부를 확인하지 못했습니다. 전화로 문의해 주세요.');setSuccess(true);form.reset();}
  catch(error){setStatus(error instanceof Error?error.message:'접수에 실패했습니다. 전화로 문의해 주세요.');}finally{busyRef.current=false;setBusy(false);}
  }
- const nav=[['/about','리애토 소개'],['/programs','프로그램'],['/education','교육·클래스']];
+ const nav=[['/about','리애토 소개'],['/programs','프로그램'],['/education','교육·클래스'],['https://liaeto-wellness.netlify.app/blog/','센터 블로그']];
  const options=[...services.map(p=>p.name),...firstVisits.map(p=>p.name),'리애토 라이프 리셋 4060','Liaeto Wellness Membership',...courses.map(c=>c.name),'기관·단체 출강'];
  return <ConsultationContext.Provider value={open}><div className="wellness"><a className="w-skip" href="#main">본문 바로가기</a>
  <header className="w-header"><div className="w-container w-header-inner"><a className="w-logo" href="/" aria-label="리애토 웰니스 센터 홈"><img src={center.logo} alt="LIAETO WELLNESS CENTER 공식 로고" width="1080" height="1080"/></a><button className="w-menu" aria-expanded={menu} aria-controls="w-nav" onClick={()=>setMenu(!menu)}>{menu?'메뉴 닫기 ×':'메뉴 ☰'}</button><nav id="w-nav" className={menu?'is-open':''} aria-label="주요 메뉴">{nav.map(([url,name])=><a key={url} href={url} aria-current={path===url?'page':undefined}>{name}</a>)}<Consult/></nav></div></header>
